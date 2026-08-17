@@ -31,14 +31,10 @@ Before running this project, ensure you have the following installed:
 - Eclipse or Spring Tool Suite (STS)
 
 ## Setup and Installation
-# 🎁 Donate
 
-<a href="https://buymeacoffee.com/1122anuragg">
-  <img src="https://user-images.githubusercontent.com/25067102/154570688-9e143f2b-fee3-4b05-a9d2-a7a3013b2b51.png" />
-<a/>
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-repository-url/FoodFrenzy.git
+    git clone https://github.com/abhigyan-git-code/food-delivery-web-app.git
     ```
 
 2. Navigate to the project directory:
@@ -46,14 +42,21 @@ Before running this project, ensure you have the following installed:
     cd FoodFrenzy
     ```
 
-3. Configure MySQL Database:
-    - Create a new MySQL database.
-    - Update `application.properties` with your MySQL credentials:
+3. Configure postgresql Database:
+    - Create a new postgresql database.
+    - Update `application.properties` with your postgresql credentials:
       ```properties
-      spring.datasource.url=jdbc:mysql://localhost:3306/foodfrenzy
-      spring.datasource.username=root
-      spring.datasource.password=root
+      spring.datasource.url=jdbc:postgresql://localhost:5432/foodfrenzy
+      spring.datasource.username=postgres
+      spring.datasource.password=12345
+      spring.datasource.driver-class-name=org.postgresql.Driver
+
       spring.jpa.hibernate.ddl-auto=update
+      spring.jpa.show-sql=true
+      spring.jpa.properties.hibernate.format_sql=true
+      spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+
+      server.port=8080
       ```
 
 4. Run the project:
@@ -72,10 +75,6 @@ Here is a preview of the FoodFrenzy interface:
 ![Screenshot 2025-05-19 143441](https://github.com/user-attachments/assets/09c92348-ec06-4607-9ae4-88b28cc1e0ec)
 ![Screenshot 2025-05-19 143452](https://github.com/user-attachments/assets/0e73aece-a28c-413d-9363-245358a0e439)
 ![Screenshot 2025-05-19 143504](https://github.com/user-attachments/assets/ac26bd92-0fcd-473d-a175-9bc45fdb12ba)
-
-
-![image](https://github.com/user-attachments/assets/3d407958-efbe-449f-b4e1-5b08b9f8a28b)
-
 
 ![Screenshot 2024-08-24 194958](https://github.com/user-attachments/assets/c11a4710-69f8-42fd-b9d7-2b5278b2c8a3) 
 
