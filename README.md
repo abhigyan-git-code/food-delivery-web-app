@@ -12,7 +12,7 @@ FoodFrenzy is a comprehensive system designed for managing customers, inventory,
 - **User Authentication**: Secure login and authentication for admin and staff members.
 - **Role-Based Access Control**: Define roles and permissions for different user types.
 - **Thymeleaf Templates**: Utilizes Thymeleaf for dynamic HTML templates.
-- **Database Integration**: Integrated with MySQL for data storage and retrieval.
+- **Database Integration**: Integrated with postgresql for data storage and retrieval.
 
 ## Technology Stack
 
